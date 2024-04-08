@@ -1,4 +1,5 @@
+cd theDirectory
 cd left
 cd down
-cd beginning/
+cd beginning
 cat README

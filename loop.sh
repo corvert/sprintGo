@@ -1,4 +1,4 @@
-VARIABLE=101
+VARIABLE=1
 
 if [ ${VARIABLE} -gt 100 ]; then
 VARIABLE=100

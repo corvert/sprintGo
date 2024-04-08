@@ -1,5 +1,4 @@
-cd theDirectory
-cd left
-cd down
-cd beginning
-cat README
+echo "cd left"
+echo "cd down"
+echo "cd beginning"
+echo "cat README"

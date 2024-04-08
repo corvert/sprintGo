@@ -1,8 +1,7 @@
-VARIABLE=1
+VARIABLE=$1
 
-if [ ${VARIABLE} -gt 100 ]; then
-VARIABLE=100
-
+if [ $VARIABLE -gt 100 ]; then
+    VARIABLE=100
 fi
 
 for((i=1; i<=$VARIABLE; ++i)); do

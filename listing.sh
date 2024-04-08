@@ -1,0 +1,1 @@
+ls --ignore=_* --ignore=__* -F -m -c

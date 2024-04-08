@@ -1,7 +1,10 @@
-VARIABLE=$1
+VARIABLE=101
 
-while [[  ${VARIABLE} -gt 100 ]]; do
-  sleep 0.1
+if [ ${VARIABLE} -gt 100 ]; then
+VARIABLE=100
+
+fi
+
+for((i=1; i<=$VARIABLE; ++i)); do
+   echo "$i times I've printed orvetpriimagi"
 done
-
-echo "times I've printed orvetpriimagi"

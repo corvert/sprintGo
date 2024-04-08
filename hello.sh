@@ -1,3 +1,1 @@
-$ bash hello.sh
-Hello orvetpriimagi!
-$
+echo "Hello orvetpriimagi!"

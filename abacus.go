@@ -1,10 +1,4 @@
-package main
-
-import "fmt"
-
-func main(){
-	fmt.Println(Abacus(4,2))
-}
+package sprint
 
 func Abacus(a int, b int) int{
 	return a/b

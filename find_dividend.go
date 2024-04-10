@@ -8,6 +8,10 @@ func FindDividend(from, to, divisor int) int {
 		result = -1
 	}
 
+	if from < to{
+		result = -1
+	}
+
 	for i := from; i < to; i++ {
 		if i%divisor == 0 {
 			result = i

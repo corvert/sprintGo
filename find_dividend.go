@@ -4,11 +4,11 @@ func FindDividend(from, to, divisor int) int {
 
 	result := 0
 
-	if divisor <= 0{
+	if divisor == 0 {
 		result = -1
 	}
 
-	if from < to{
+	if from < to {
 		result = -1
 	}
 

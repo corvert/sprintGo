@@ -12,7 +12,7 @@ func CountDivisible(from, to, step, divisor int) int {
 	}
 
 	for i := from; i < to; i+=step{
-		if ((from+i) % divisor == 0){
+		if (i % divisor == 0){
 			count++
 		}
 	

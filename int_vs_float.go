@@ -6,7 +6,7 @@ func IntVsFloat(i int, f float32) string {
 		return "Same"
 	} 
 	if float32(i)> f {
-		return "Integer "
+		return "Integer"
 	} 
-	return "Float "
+	return "Float"
 }

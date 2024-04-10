@@ -4,6 +4,10 @@ func FindDividend(from, to, divisor int) int {
 
 	result := 0
 
+	if divisor == 0{
+		return -1
+	}
+
 	for i := from; i < to; i++ {
 		if i%divisor == 0 {
 			result = i
@@ -14,5 +18,6 @@ func FindDividend(from, to, divisor int) int {
 		}
 
 	}
+
 	return result
 }

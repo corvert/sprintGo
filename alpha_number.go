@@ -3,8 +3,11 @@ package sprint
 func AlphaNumber(n int) string {
 	result := ""
 
+	if n == 0{
+		result = "a"
+	}
+
 	if n < 0 {
-		
 		result += "-"
 		n *= -1
 	}
@@ -21,7 +24,6 @@ func AlphaNumber(n int) string {
 		result += string(rune('a' + slc[i]))
 
 	}
-	
 
 	return result
 

@@ -1,15 +1,11 @@
 package sprint
 
-import (
-	"strconv"
-)
-
 func Countdown(n int) string {
 
-	result := "\""
+	result := ""
 
 	for i := n; i >= 0; i -= 2 {
-		result += strconv.Itoa(i) + ", "
+		result += string(rune('0'+i)) + ", "
 	}
-	return result + "0!\""
+	return result + "0!"
 }

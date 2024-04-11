@@ -1,14 +1,16 @@
 package sprint
 
-import "strconv"
-
 func SimpleStrToInt(s string) int {
 
-value, err := strconv.Atoi(s)
-if err != nil{
-	return 0
-}
+	num := 0
 
-	return value
+	for _, digit := range s {
+		if digit >= '0' && digit <= '9' {
+			num = num*10 + int(digit-'0')
+		} else{
+			return 0
+		}
 
+	}
+	return num
 }

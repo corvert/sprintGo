@@ -11,7 +11,7 @@ func FilterBySum(arr [][]int, limit int) [][]int {
 		for j := 0; j < len(arr[i]); j++ {
 			sum += arr[i][j]
 		}
-		fmt.Println(sum)
+	
 		if sum >= limit {
 			result = append(result, arr[i])
 		}

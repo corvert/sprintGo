@@ -8,10 +8,10 @@ func RemoveElementsInRange(arr []float64, from, to int) []float64 {
 
 	
 	if from <0 {
-		from *= -1
+		return arr
 	}
 	if to <0 {
-		to *= -1
+		return arr
 	}
 	
 	if from > to {

@@ -15,14 +15,14 @@ func RemoveElementsInRange(arr []float64, from, to int) []float64 {
 		to = len(arr)
 	}
 
-
+/*
 	if from <0 {
 		from *= -1
 	}
 	if to <0 {
 		to *= -1
 	}
-
+*/
 
 	arr = append(arr[:from], arr[to:]...)
 

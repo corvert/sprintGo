@@ -5,17 +5,24 @@ func ToCapitalCase(s string) string {
 	isWord := false
 
 	for i, r := range result {
-		if (r >= 'a' && r <= 'z') || (r>='A' && r<='Z') {
-			if !isWord {
-				if r>='a' && r<='z'{
-				r -= 'a' - 'A'
-				}
+
+		if !isWord {
+			if r >= 'a' && r <= 'z' {
+				result[i] = r - ('a' - 'A')
+			} else {
+				result[i] = r
 			}
-			isWord = true
+
+		} else if r >= 'A' && r <= 'Z' {
+			result[i] = r + ('a' - 'A')
 		} else {
+			result[i] = r
+		}
+		if r >='a' && r<='z' || r>='A'&&r<='Z'|| r>='0'&& r<='9'{
+			isWord = true
+		}else{
 			isWord = false
 		}
-		result[i] = r
 	}
 
 	return string(result)

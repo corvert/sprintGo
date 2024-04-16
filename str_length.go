@@ -1,15 +1,20 @@
 package sprint
 
-
-
 func StrLength(s string) []int {
+	//sArray := []rune(s)
 	result := []int{}
-	sLen := len(s)
-	byteLen := int64(len(s))
 
-	
+
+	sLen := 0
+
+	for i := 0; i < len(s); i++ {
+		sLen++
+	}
+
+	byteSize := len(s)
+
 	result = append(result, sLen)
-	result = append(result, int(byteLen))
+	result = append(result, byteSize)
 
 	return result
 

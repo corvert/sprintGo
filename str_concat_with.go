@@ -7,7 +7,7 @@ func StrConcatWith(strs []string, sep string) string {
 		result += v+sep
 	}
 
-	result= result[:len(result)-1]
+	result= result[:len(result)-len(sep)]
 
 	return result
 }

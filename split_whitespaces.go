@@ -11,7 +11,7 @@ func SplitWhitespaces(s string) []string {
 		res = res + string(v)
 		
 	
-		if v == ' '{
+		if v == ' '|| v=='\n' || v == '\t'{
 			res = res[:len(res)-1]
 			result =append(result, res)
 			res=""

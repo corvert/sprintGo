@@ -1,11 +1,11 @@
 package sprint
 
-import "unicode/utf8"
+
 
 func StrLength(s string) []int {
 	result := []int{}
 	sLen := len(s)
-	byteLen := utf8.RuneCountInString(s)
+	byteLen := int64(len(s))
 
 	
 	result = append(result, sLen)

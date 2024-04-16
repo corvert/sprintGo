@@ -4,7 +4,6 @@ func StrLength(s string) []int {
 	//sArray := []rune(s)
 	result := []int{}
 
-
 	sLen := 0
 
 	for i := 0; i < len(s); i++ {

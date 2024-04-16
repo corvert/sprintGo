@@ -17,6 +17,9 @@ func SplitWhitespaces(s string) []string {
 			res=""
 		}
 	}
+	if res != ""{
+		result = append(result, res)
+	}
 
 	return result
 

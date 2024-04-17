@@ -1,6 +1,5 @@
 package sprint
 
-import "fmt"
 
 func SubstrIndex(s string, toFind string) int {
 
@@ -15,7 +14,7 @@ func SubstrIndex(s string, toFind string) int {
 
 	for i := 0; i <= len(s); i++ {
 		if s[i:i+len(toFind)] == toFind {
-			fmt.Println(s[i:i+len(toFind)])
+		
 			return i
 		}
 	}

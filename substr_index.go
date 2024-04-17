@@ -4,7 +4,7 @@ package sprint
 
 func SubstrIndex(s string, toFind string) int {
 
-	if toFind>s{
+	if len(toFind)>len(s){
 		return -1
 	}
 

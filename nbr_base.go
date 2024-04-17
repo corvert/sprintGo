@@ -13,7 +13,7 @@ func NbrBase(n int, base string) string {
 	
 	counts := make(map[rune]int)
 	for _, char := range base{
-		if char == 1||  char == '+' || char == '-'{
+		if char == '+' || char == '-'{
 			return "NV"
 		}
 		counts[char]++

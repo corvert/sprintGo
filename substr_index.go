@@ -1,20 +1,21 @@
 package sprint
 
-
-
 func SubstrIndex(s string, toFind string) int {
 
-	if len(toFind)>len(s){
+	if len(toFind)==0{
+		return 0
+	}
+
+	if len(toFind) > len(s) {
 		return -1
 	}
 
-for i:=0; i < len(s); i++{
-	if s[i:i+len(toFind)] == toFind{
+	for i := 0; i < len(s); i++ {
+		if s[i:i+len(toFind)] == toFind {
 
-		return i
+			return i
+		}
 	}
-}
-
 
 	return -1
 

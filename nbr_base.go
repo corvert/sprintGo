@@ -6,6 +6,10 @@ func NbrBase(n int, base string) string {
 	if len(base) < 2{
 		return "NV"
 	}
+
+	if base == ""{
+		return "NV"
+	}
 	
 	counts := make(map[rune]int)
 	for _, char := range base{

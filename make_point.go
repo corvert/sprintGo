@@ -1,17 +1,17 @@
 package sprint
 
 type Point struct {
-	X float64
-	Y float64
+	X float32
+	Y float32
 	Text string
 }
 
 func MakePoint(x, y float32, text string) Point {
 	 var p Point
 
-	 p.X = 0
-	 p.Y = 0
-	 p.Text = ""
+	 p.X = x
+	 p.Y = y
+	 p.Text = text
 
 	 return p
 

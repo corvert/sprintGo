@@ -9,15 +9,17 @@ type Circle struct{
 }
 
 func GetCircle(r float32) Circle {
-	var result Circle
+	//var result Circle
 	pi := float32(3.14)
-	result.Radius := r
-	result.Diameter := 2*r
-	result.Area := pi*(r*r)
-	result.Perimeter := 2*pi*r
+	radius := r
+	diameter := 2*r
+	area := pi*(r*r)
+	derimeter := 2*pi*r
+
+	
 
 
 
-	return result
+	return Circle{Radius: radius, Diameter: diameter, Area: area, Perimeter:  derimeter}
 
 }

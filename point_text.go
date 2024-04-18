@@ -14,7 +14,7 @@ func PointText(p Point) Point {
 
 	
 
-	result := fmt.Sprintf("Text at (%f, %f)", p.X, p.X)
+	result := fmt.Sprintf("Text at (%f, %f)", p.X, p.Y)
 
 	return Point{X: p.X, Y: p.Y, Text: result}
 

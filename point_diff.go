@@ -1,11 +1,10 @@
 package sprint
-/*
+
 type Point struct {
 	X float32
 	Y float32
-	
 }
-*/
+
 
 func PointDiff(p1, p2 Point) Point {
 

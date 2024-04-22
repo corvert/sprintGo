@@ -10,6 +10,10 @@ func ToThePowerRecursive(n int, power int) int {
 		return 0
 	}
 
+	if power == 1{
+		return n
+	}
+
 	return n * ToThePowerRecursive(n, power-1)
 
 }

@@ -2,7 +2,7 @@ package sprint
 
 func ToThePowerIterative(n int, power int) int {
 
-	if power <= 0 {
+	if power < 0 {
 		return 0
 	}
 

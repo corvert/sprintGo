@@ -2,9 +2,9 @@ package sprint
 
 func FactorialIterative(n int) int {
 
-	if n <2{
+	if n < 1 {
 		return 0
-	
+
 	}
 
 	sum := 1

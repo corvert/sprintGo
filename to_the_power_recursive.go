@@ -6,8 +6,8 @@ func ToThePowerRecursive(n int, power int) int {
 		return 0
 	}
 
-	if power < 1 {
-		return 1
+	if power < 0 {
+		return 0
 	}
 
 	return n * ToThePowerRecursive(n, power-1)

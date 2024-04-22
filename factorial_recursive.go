@@ -8,5 +8,5 @@ func FactorialRecursive(n int) int {
 		return 0
 	}
 
-	return n*FactorialIterative(n-1)
+	return n*FactorialRecursive(n-1)
 }

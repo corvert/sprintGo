@@ -2,6 +2,12 @@ package sprint
 
 func Sqrt(n int) int {
 
+	if n == 1{
+		return 1
+	}
+
+	
+
 
 	if n>0{
 		res := 1

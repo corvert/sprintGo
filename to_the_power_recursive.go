@@ -5,7 +5,6 @@ func ToThePowerRecursive(n int, power int) int {
 	if n==0{
 		return 0
 	}
-
 	if power < 0 {
 		return 0
 	}

@@ -1,7 +1,5 @@
 package sprint
 
-import "fmt"
-
 func LongestCommonSubstr(str1, str2 string) string {
 	m := len(str1)
 	n := len(str2)
@@ -11,10 +9,9 @@ func LongestCommonSubstr(str1, str2 string) string {
 	end := 0
 
 	len := make([][]int, m+1)
-	for i := range len{
+	for i := range len {
 		len[i] = make([]int, n+1)
 	}
-	
 
 	currRow := 0
 
@@ -40,7 +37,7 @@ func LongestCommonSubstr(str1, str2 string) string {
 	if result == 0 {
 		return "-1"
 	}
-	
+
 	return str1[end-result+1 : result]
 
 }

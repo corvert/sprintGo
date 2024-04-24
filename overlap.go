@@ -3,29 +3,22 @@ package sprint
 func Overlap(arr1, arr2 []int) []int {
 
 	result := []int{}
-	/*
-	feil := map[int]bool{}
-
-	for _, v := range arr1{
-		for _, w := range arr2{
-			if v == w {
-				result = append(result, v)
-				//feil[v]= true
-			}
-		}
-	}
 	
-	*/
+	seen := map[int]int{}
 
-	// Traverse each element in arr1
+	for _, num2 := range arr2{
+		seen[num2]++
+	}
+
+
 	for _, num1 := range arr1 {
-		// Check if num1 exists in arr2
-		for _, num2 := range arr2 {
-			if num1 == num2 {
+	
+		
+			if seen[num1]>0{
 				result = append(result, num1)
-				break
+				seen[num1]--
 			}
-		}
+		
 	}
 
 

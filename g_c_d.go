@@ -1,6 +1,15 @@
 package sprint
 
 func GCD(a, b int) int {
+
+	if a==b{
+		return a
+	}
+
+	if b==0{
+		return a
+	}
+
 	res := 0
 
 	for i := 1; i < b; i++ {

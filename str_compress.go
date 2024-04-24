@@ -7,6 +7,10 @@ func StrCompress(input string) string {
 	output := ""
 	count := 1
 
+	if input == ""{
+		return output
+	}
+
 	for i := 1; i < len(input); i++ {
 
 		if input[i] == input[i-1] {

@@ -38,6 +38,6 @@ func LongestCommonSubstr(str1, str2 string) string {
 		return ""
 	}
 
-	return str1[end-result+1 : result]
+	return str1[end-result+1 : end]
 
 }

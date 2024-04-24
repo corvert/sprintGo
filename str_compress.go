@@ -13,10 +13,21 @@ func StrCompress(input string) string {
 			count++
 
 		} else {
+			if count > 1{
 			output += fmt.Sprintf("%v%c", count, input[i-1])
+			} else{
+				output += fmt.Sprintf("%c", input[i-1])
+			}
 			count = 1
 		}
 	}
-	output += fmt.Sprintf("%c", input[len(input)-1])
+	if count > 1{
+		output += fmt.Sprintf("%v%c",count, input[len(input)-1])
+		
+	}else{
+		output += fmt.Sprintf("%c", input[len(input)-1])
+	
+}
+
 	return output
 }

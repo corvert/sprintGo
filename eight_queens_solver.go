@@ -18,7 +18,8 @@ func EightQueensSolver() string {
 	for _, output := range outputs {
 		result += formatSol(output)
 	}
-	return result
+	result = result[:len(result)-1]
+	return  result
 }
 
 func formatSol(output []int) string {

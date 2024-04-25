@@ -27,7 +27,6 @@ func formatSol(output []int) string {
 		result += strconv.Itoa(row)
 	}
 	result += "\n"
-	result = result[:len(result)-1]
 	return result
 }
 
